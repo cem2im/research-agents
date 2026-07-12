@@ -1,6 +1,6 @@
 # Biomarker Device Concepts — Dagdeviren (MIT) × Harvard GI & Endocrinology
 
-**Status:** Living document — iteration loop active. Last iteration: 2026-07-12 (Iteration 1).
+**Status:** Living document — iteration loop active. Last iteration: 2026-07-12 (Iteration 2).
 **Goal:** Land a small set of fundable, high-impact biomarker-device concepts we can pursue **with Prof. Canan Dağdeviren as MIT PI**, jointly with a **Harvard clinical PI in GI and/or endocrinology**.
 
 ---
@@ -82,11 +82,25 @@ Scoring 1–5 (5 = best). **Leverage** = fit to her existing platform; **Whitesp
 
 **Iteration 1 (2026-07-12):** Mapped her platforms + Harvard bridge; generated 6 concepts; scored; selected #2 (flagship) and #1 (moonshot).
 
-**To do next iterations:**
-1. Pull her *exact* 2024–25 publication list (Media Lab pubs page was 502 — retry) to confirm no one has already started #2.
-2. Competitive-landscape check: who else has a wearable gastric-emptying ultrasound? (UCSD Xu lab, etc.) Quantify the whitespace.
-3. Name specific Harvard endocrine/GI faculty and their active grants for a real co-PI shortlist.
-4. Draft one-paragraph specific aims for #2.
-5. Pressure-test #1's sensor chemistry against the latest continuous-hormone-sensing literature.
+**Iteration 2 (2026-07-12): competitive landscape + named co-PIs — strategy revised.**
 
-*(Sources for Iteration 1 captured in the PR description.)*
+*Competitive finding (material):* **Sheng Xu's lab (UC San Diego)** already demonstrated a **wearable ultrasound patch that monitors gastric activity/fullness** and holds a **patent on gastric-fullness monitoring** (US 10,593,231). This is the incumbent for skin-worn gastric ultrasound. **Implication: idea #2's novelty as "wearable gastric ultrasound" is weaker than Iteration 1 assumed — Whitespace drops 4→2 if pitched generically.**
+
+*Two ways to keep #2 defensible against Xu:*
+- **Reframe the biomarker, not the modality.** Xu's demos target gastric *fullness/volume*. The unmet, drug-relevant readout is **gastric emptying *rate* + antral contractility as the pharmacodynamic biomarker of GLP-1 therapy and of GLP-1–induced gastroparesis** — validated against scintigraphy, in an endocrine/obesity cohort. That is a clinical-question moat, not a hardware moat (Whitespace recovers to ~3–4).
+- **Play to what is uniquely hers.** Xu is skin-surface only. Dağdeviren's signature is the **intraluminal, self-powered, tissue-adherent** device (2017 ingestible piezo). A **gastric-adherent / ingestible motility+emptying sensor** reaches where a skin patch cannot and is harder to copy — this nudges the portfolio toward a **#1/#2 hybrid**: an ingestible motility sensor as the near-term, uniquely-hers companion biomarker to incretin action, with luminal hormone sensing as the reach aim.
+
+*Named Harvard co-PI shortlist (to confirm interest/grants next iteration):*
+- **GI / motility:** **Walter W. Chan, MD MPH** — Director, Center for GI Motility, Brigham & Women's. **Giovanni Traverso, MD PhD** — Brigham/MGH + MIT (warm intro, already co-authored her GI work).
+- **Endocrine / obesity medicine:** **Fatima Cody Stanford, MD MPH** — MGH Weight Center, Division of Endocrinology (neuroendocrine), Harvard Med; active in GLP-1/obesity. (Also scan MGH Weight Center GI–endocrine faculty.)
+
+*Revised recommendation:* Lead with the **uniquely-hers ingestible/gastric-adherent motility→emptying biomarker** (differentiates from Xu, leverages her 2017 platform, endocrine PD framing) as the fundable aim; keep **luminal gut-hormone sensing** as the reach aim. Co-PIs: Chan or Traverso (GI) + Stanford (endocrine).
+
+**To do next iterations:**
+1. Retry Media Lab pubs page (was 502) to confirm exact 2024–25 output and that she has not already started a gastric device.
+2. Quantify Xu-lab gap precisely: has anyone published *emptying-rate* (not just fullness) from a wearable? Search + read the gastric-EGG/ultrasound papers.
+3. Confirm the three named co-PIs' current grants/openness; add 1–2 alternates.
+4. Draft one-paragraph Specific Aims for the revised lead concept.
+5. Pressure-test luminal hormone-sensing chemistry vs. latest continuous-sensing literature (biofouling, pM sensitivity, calibration).
+
+*(Sources for Iterations 1–2 captured in the PR description and commit history.)*
