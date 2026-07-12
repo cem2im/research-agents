@@ -131,4 +131,6 @@ Scoring 1–5 (5 = best). **Leverage** = fit to her existing platform; **Whitesp
 
 **✅ Converged.** The concept is pitch-ready: a differentiated lead device (conformable gastric-dynamics patch, ported in-house from her bladder patch), a uniquely-hers reach (ingestible motility + staged hormone sensing), two clinical indications (GLP-1 PD monitoring + pre-procedure aspiration risk), named MIT + Harvard GI + endocrine co-PIs, a 3-aim R01 structure, and an evidence-based risk assessment. **Loop stopped — no further ticks armed.** Restart only to (a) draft the full proposal narrative, or (b) refresh the competitive/literature scan before submission.
 
+**Follow-up (2026-07-12): full proposal narrative drafted → [`proposal-gastric-dynamics-patch.md`](./proposal-gastric-dynamics-patch.md)** — NIH-style Specific Aims page + Significance / Innovation / Approach / Team, anchored with market and standard-of-care data (54.3M U.S. GLP-1 scripts; scintigraphy is a 4-h, radiation-based test run to protocol by only ~58% of institutions). Remaining pre-submission items listed at the foot of that file.
+
 *(Sources for Iterations 1–4 captured in the PR description and commit history.)*
