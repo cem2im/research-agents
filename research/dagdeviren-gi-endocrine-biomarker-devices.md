@@ -1,6 +1,6 @@
 # Biomarker Device Concepts — Dagdeviren (MIT) × Harvard GI & Endocrinology
 
-**Status:** Living document — iteration loop active. Last iteration: 2026-07-12 (Iteration 3).
+**Status:** ✅ **Converged (Iteration 4, 2026-07-12).** Lead concept, differentiation, dual clinical indications, named co-PIs, 3-aim structure, and an evidence-based risk assessment of the reach aim are all in place — pitch-ready. Iteration loop stopped.
 **Goal:** Land a small set of fundable, high-impact biomarker-device concepts we can pursue **with Prof. Canan Dağdeviren as MIT PI**, jointly with a **Harvard clinical PI in GI and/or endocrinology**.
 
 ---
@@ -119,6 +119,16 @@ Scoring 1–5 (5 = best). **Leverage** = fit to her existing platform; **Whitesp
 
 *Funding fit:* NIH **NIDDK** (obesity/T2D/gastroparesis) + **NIBIB** (device); MIT **HEALS**; NORCH pilot; GLP-1 industry (they need PD/safety biomarkers). Structure = NIH "safe aim (patch) + reach aim (luminal sensing)."
 
-**Convergence status:** The lead concept, its differentiation, named co-PIs, dual clinical indications, and a 3-aim structure are now in place. **Remaining open item before this is pitch-ready:** pressure-test Aim 3's luminal hormone-sensing chemistry (biofouling, pM sensitivity, calibration) against the latest continuous-sensing literature — the only piece still at "assertion" rather than "evidenced." Next tick handles that, then the loop can stop.
+**Iteration 4 (2026-07-12): reach-aim chemistry pressure-tested → converged, loop stopped.**
 
-*(Sources for Iterations 1–3 captured in the PR description and commit history.)*
+*Evidence check on Aim 3 (luminal gut-hormone sensing):* the continuous-molecular-monitoring literature (E-AB / electrochemical aptamer sensors) says clearly:
+- **Peptide size is the wall.** E-AB sensors perform best for analytes **<1 kDa**; the incretins are larger peptides (**GLP-1 ≈3.3 kDa, PYY ≈4.2 kDa, ghrelin ≈3.3 kDa**), whose slow binding/dissociation kinetics are the fundamental limiter. Direct continuous peptide sensing is not shovel-ready.
+- **Stability is improving but proven in blood, not lumen.** Historic in-vivo E-AB lifetime <12 h under voltage cycling; 2024–25 advances (mucosa-inspired anti-fouling interfaces, XNA aptamers, dual-aptamer drift cancellation, size-selective hydrogels slowing drift ~30×) now reach **~1 week — inside blood vessels.** The **gut lumen** (acid, digestive enzymes, bile, food) is far more hostile and has **no demonstrated continuous hormone sensing.**
+
+*Consequence — Aim 3 reframed honestly (does not change the core):*
+- Keep hormone sensing as a **staged reach aim**: ex-vivo / gut-organ-on-chip → acute large-animal, using **serosal or mucosal ISF** (blood-adjacent, where the 2024–25 E-AB advances transfer) rather than raw luminal peptide sensing; and/or track a **<1 kDa small-molecule surrogate** of enteroendocrine activity instead of the peptide directly.
+- This **reinforces** the safe-aim/reach-aim architecture: **mechanics (Aims 1–2) is the de-risked, fundable core; chemistry (Aim 3) is a genuine, well-scoped frontier bet** — exactly the risk profile reviewers want labeled honestly.
+
+**✅ Converged.** The concept is pitch-ready: a differentiated lead device (conformable gastric-dynamics patch, ported in-house from her bladder patch), a uniquely-hers reach (ingestible motility + staged hormone sensing), two clinical indications (GLP-1 PD monitoring + pre-procedure aspiration risk), named MIT + Harvard GI + endocrine co-PIs, a 3-aim R01 structure, and an evidence-based risk assessment. **Loop stopped — no further ticks armed.** Restart only to (a) draft the full proposal narrative, or (b) refresh the competitive/literature scan before submission.
+
+*(Sources for Iterations 1–4 captured in the PR description and commit history.)*
