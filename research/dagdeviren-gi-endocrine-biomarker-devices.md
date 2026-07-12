@@ -1,6 +1,6 @@
 # Biomarker Device Concepts — Dagdeviren (MIT) × Harvard GI & Endocrinology
 
-**Status:** Living document — iteration loop active. Last iteration: 2026-07-12 (Iteration 2).
+**Status:** Living document — iteration loop active. Last iteration: 2026-07-12 (Iteration 3).
 **Goal:** Land a small set of fundable, high-impact biomarker-device concepts we can pursue **with Prof. Canan Dağdeviren as MIT PI**, jointly with a **Harvard clinical PI in GI and/or endocrinology**.
 
 ---
@@ -96,11 +96,29 @@ Scoring 1–5 (5 = best). **Leverage** = fit to her existing platform; **Whitesp
 
 *Revised recommendation:* Lead with the **uniquely-hers ingestible/gastric-adherent motility→emptying biomarker** (differentiates from Xu, leverages her 2017 platform, endocrine PD framing) as the fundable aim; keep **luminal gut-hormone sensing** as the reach aim. Co-PIs: Chan or Traverso (GI) + Stanford (endocrine).
 
-**To do next iterations:**
-1. Retry Media Lab pubs page (was 502) to confirm exact 2024–25 output and that she has not already started a gastric device.
-2. Quantify Xu-lab gap precisely: has anyone published *emptying-rate* (not just fullness) from a wearable? Search + read the gastric-EGG/ultrasound papers.
-3. Confirm the three named co-PIs' current grants/openness; add 1–2 alternates.
-4. Draft one-paragraph Specific Aims for the revised lead concept.
-5. Pressure-test luminal hormone-sensing chemistry vs. latest continuous-sensing literature (biofouling, pM sensitivity, calibration).
+**Iteration 3 (2026-07-12): publication check + whitespace + co-PIs confirmed → Specific Aims drafted.**
 
-*(Sources for Iterations 1–2 captured in the PR description and commit history.)*
+*Publication check (decisive):* Her post-2017 device output is the **conformable phased-array bladder-volume ultrasound patch** (*Nature Electronics* 2023) and the **breast patch** (*Science Advances* 2023) — and **nothing on GI/gastric/hormone since the 2017 ingestible**. Two consequences:
+- The gastric lane is **open in her own hands** — she has not started it.
+- The **bladder patch is the key transferable asset.** It proves *internal-organ volumetry* with her conformable array, so **gastric volume/emptying is a direct in-house port** (bladder → stomach is a much stronger, more defensible move than breast → stomach, and differentiates from Xu on both the array and the clinical question). **This promotes the conformable gastric ultrasound patch back to primary fundable aim.**
+
+*Whitespace confirmed + near-term indication found:* GLP-1–induced delayed emptying is now a documented **pre-procedure aspiration risk** — clinicians already perform *point-of-care gastric ultrasonography* to assess it (e.g., trial NCT06388213), and GLP-1's motility effects are reviewed in *Endocrinology* 2024 (bqae155). But **no continuous/wearable device quantifies gastric emptying *rate* as a PD or safety biomarker.** That gives the flagship **two indications**: (a) GLP-1 pharmacodynamic monitoring, and (b) **pre-procedure aspiration-risk screening** — a concrete, near-term, reimbursable use case with a ready clinical adoption path.
+
+*Co-PIs confirmed:*
+- **Walter W. Chan, MD MPH** — Director, BWH Center for GI Motility; Harvard Assoc. Prof.; part of an **NINDS P01** consortium. → GI-motility co-PI, aspiration-risk/motility validation.
+- **Fatima Cody Stanford, MD MPH** — MGH Weight Center (Endocrinology/Neuroendocrine); anchored in **Harvard's Nutrition Obesity Research Center (NORCH)**; high-profile GLP-1/obesity clinical voice (NEJM/Lancet). → endocrine co-PI, obesity/GLP-1 cohort.
+- Warm intro / device-clinical bridge: **Giovanni Traverso** (BWH/MGH + MIT), already co-authored her 2017 GI work.
+
+### Draft Specific Aims — "Conformable Gastric Dynamics Patch as a Pharmacodynamic Biomarker for GLP-1 Therapy"
+
+**Aim 1 — Build & validate the device (MIT, Dağdeviren).** Adapt her conformable phased-array ultrasound patch (bladder/breast-proven) to the epigastrium; develop motion-robust on-patch ML to segment the gastric antrum and compute **emptying rate (T½), accommodation, and antral contractility** continuously. Validate in phantoms and healthy volunteers against **gastric-emptying scintigraphy** (gold standard) and standard point-of-care gastric ultrasonography.
+
+**Aim 2 — Clinical validation as a GLP-1 PD + safety biomarker (Harvard).** In an obesity/T2D cohort on GLP-1 receptor agonists (**Stanford / MGH Weight Center & NORCH**), correlate patch-derived emptying with drug dose/titration, satiety, and delayed-emptying/gastroparesis symptoms; in parallel, test **pre-procedure gastric-content / aspiration-risk assessment** against clinical ultrasonography (**Chan / BWH GI Motility**).
+
+**Aim 3 — Reach: uniquely-hers intraluminal companion.** Integrate her **self-powered ingestible / gastric-adherent piezoelectric motility sensor** (2017 platform) for intraluminal ground truth, and prototype **luminal gut-hormone (GLP-1/PYY) electrochemical sensing** toward the first continuous readout of the enteroendocrine axis. *(High-risk; staged ex-vivo → acute large-animal → chronic.)*
+
+*Funding fit:* NIH **NIDDK** (obesity/T2D/gastroparesis) + **NIBIB** (device); MIT **HEALS**; NORCH pilot; GLP-1 industry (they need PD/safety biomarkers). Structure = NIH "safe aim (patch) + reach aim (luminal sensing)."
+
+**Convergence status:** The lead concept, its differentiation, named co-PIs, dual clinical indications, and a 3-aim structure are now in place. **Remaining open item before this is pitch-ready:** pressure-test Aim 3's luminal hormone-sensing chemistry (biofouling, pM sensitivity, calibration) against the latest continuous-sensing literature — the only piece still at "assertion" rather than "evidenced." Next tick handles that, then the loop can stop.
+
+*(Sources for Iterations 1–3 captured in the PR description and commit history.)*
