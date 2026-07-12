@@ -134,3 +134,23 @@ Scoring 1–5 (5 = best). **Leverage** = fit to her existing platform; **Whitesp
 **Follow-up (2026-07-12): full proposal narrative drafted → [`proposal-gastric-dynamics-patch.md`](./proposal-gastric-dynamics-patch.md)** — NIH-style Specific Aims page + Significance / Innovation / Approach / Team, anchored with market and standard-of-care data (54.3M U.S. GLP-1 scripts; scintigraphy is a 4-h, radiation-based test run to protocol by only ~58% of institutions). Remaining pre-submission items listed at the foot of that file.
 
 *(Sources for Iterations 1–4 captured in the PR description and commit history.)*
+
+---
+
+## Branch B (2026-07-12): "Cortisol measurement through blood" — evaluated
+
+**Verdict: strong clinical idea, tractable chemistry — but two caveats: (1) "through blood" is likely the *wrong matrix*; (2) it's a weaker *platform* fit for Dağdeviren and drops the GI half of the mission.**
+
+*Why cortisol is fundamentally more tractable than the incretins:* cortisol is a **small molecule (~362 Da)**, comfortably inside the **<1 kDa** sweet spot for electrochemical-aptamer (E-AB) sensors — the exact size wall that blocked continuous GLP-1/PYY sensing in Aim 3. Continuous cortisol E-AB sensing is already demonstrated in **undiluted human serum** (LOD ~0.17 nM, range 1–1000 nM, LC/MS-concordant). So the sensing chemistry is de-risked in a way the gut-hormone reach aim was not.
+
+*Why "through blood" is probably the wrong choice:* blood is the gold standard but the hardest matrix to access continuously — it means an **indwelling/intravascular or implantable** sensor with thrombosis/infection risk and a heavy regulatory path. The field is instead converging on **interstitial fluid (ISF) via microneedles**: cortisol sits in ISF at ~plasma-free-cortisol proportions, sampling is painless/minimally invasive, and — decisively — **ISF is the only fluid samplable while asleep**, which is what you need to capture the **midnight cortisol / circadian nadir** that actually diagnoses Cushing's. Sweat/saliva lag and can't be sampled during sleep. An active trial (**NCT06980753**) is already doing continuous ISF steroid monitoring for adrenal disorders — validation of need *and* a competitor.
+
+*Clinical need (pure endocrine, real):* Cushing's syndrome (diagnosis hinges on lost circadian rhythm / elevated late-night cortisol; no continuous readout exists), adrenal insufficiency / Addison's / CAH (replacement dosing titrated to a rhythm patients can't measure — a "CGM-for-cortisol" analogy). Genuinely unmet.
+
+*Platform-fit problem (the honest weakness):* continuous cortisol sensing is a **biorecognition-chemistry** problem (aptamer/MIP + antifouling) — the turf of Plaxco/Soh/Wang/Gao, **not** Dağdeviren's piezo/ultrasound/mechanics core. She contributes as a **device-integration/packaging partner** (her microneedle/microfluidic MiNDS heritage, conformable + energy-harvesting chronic-wear packaging, or an implantable form factor), but she would **not** be the scientific originator and would need a **sensor-chemistry co-PI**. Contrast with the gastric-dynamics patch, which *is* uniquely hers.
+
+*Collaboration mapping shifts:* loses the **GI** angle entirely (cortisol is pure endocrine), and the endocrine co-PI changes from obesity (Stanford) to an **MGH/BWH adrenal–pituitary neuroendocrine** specialist (Cushing's/adrenal program).
+
+**Score (same rubric):** Leverage 2 · Whitespace 3 · Impact 4 · Collab fit 3 (endocrine-only) · Feasibility 3 (chemistry easy, blood-access hard). **Tier: viable side-bet, not the flagship.**
+
+**Recommendation:** If pursued, reframe as a **microneedle-ISF cortisol circadian monitor for adrenal disorders** (not intravascular "through blood"), with Dağdeviren doing conformable/microneedle device engineering alongside an aptamer-chemistry collaborator and an adrenal endocrinologist — or fold cortisol in as **one multiplexed analyte** on a broader wearable rather than a standalone program. As a pure "cortisol-through-blood implantable," the regulatory/risk cost is high and the science leans away from her strengths. **Keep the gastric-dynamics patch as the lead; cortisol is a credible second endocrine concept if a sensor-chemistry co-PI joins.**
